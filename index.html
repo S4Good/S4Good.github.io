@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio von Shahrukh Khan: Data Engineering, sichere Datenplattformen und praxisnahe Automatisierung."
+      content="Portfolio von Shahrukh Khan: Daten- und Prozessanalyse, Projektmanagement, Software Engineering und Applied AI."
     />
     <meta name="theme-color" content="#08111f" />
-    <title>Shahrukh Khan — Data & AI Portfolio</title>
+    <title>Shahrukh Khan — Data, Process & Applied AI Portfolio</title>
     <style>
       :root {
         --ink: #eaf2ff;
@@ -94,6 +94,8 @@
       .project-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font: .73rem var(--mono); letter-spacing: .07em; text-transform: uppercase; }
       .project-num { color: var(--cyan); }
       .project h3 { max-width: 520px; margin: 47px 0 12px; font-size: clamp(1.45rem, 2.6vw, 2.2rem); letter-spacing: -.045em; line-height: 1.02; }
+      .project-link { position: relative; z-index: 2; display: inline-flex; margin-top: 20px; color: var(--cyan); font-weight: 650; font-size: .9rem; }
+      .project-link:hover { text-decoration: underline; }
       .project p { position: relative; z-index: 1; max-width: 570px; margin: 0; color: var(--muted); }
       .chips { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 22px; }
       .chip { border: 1px solid rgba(159,190,230,.2); border-radius: 99px; padding: 5px 9px; color: #c6d7ed; font: .72rem var(--mono); }
@@ -152,6 +154,8 @@
         .brand { flex: 0 0 auto; white-space: nowrap; font-size: .9rem; }
         .brand-mark { width: 22px; height: 22px; font-size: 10px; }
         .nav-links { display: none; }
+        .hero-copy { font-size: 1rem; }
+        .hero-stats { margin-top: 42px; }
         .nav-social { gap: 6px; }
         .nav-cta { padding: 8px 10px; font-size: .8rem; white-space: nowrap; }
         .hero { min-height: 650px; }
@@ -206,16 +210,16 @@
         <div class="orbital" aria-hidden="true"><span class="orbital-node"></span></div>
         <div class="wrap hero-inner">
           <div class="eyebrow"><span class="live-dot"></span> Dresden, Deutschland · Build in public</div>
-          <h1>Aus Daten wird <em>verlässliche Wirkung.</em></h1>
-          <p class="hero-copy">Ich baue nachvollziehbare Datenlösungen, sichere Automatisierung und kleine Systeme mit echtem Praxisbezug – vom Lakehouse bis zum lokalen AI/RAG-Experiment.</p>
+          <h1>Business, Daten & <em>Technologie verbinden.</em></h1>
+          <p class="hero-copy">Ich verbinde Daten- und Prozessanalyse, Projektmanagement, Softwareentwicklung und angewandte KI. In offenen Projekten entwickle ich praxisorientierte Lösungen – von Process Mining bis zur eigenen Infrastruktur.</p>
           <div class="hero-actions">
             <a class="button primary" href="#work">Ausgewählte Projekte <span class="arrow">↓</span></a>
             <a class="button" href="https://github.com/S4Good" target="_blank" rel="noreferrer">GitHub ansehen <span class="arrow">↗</span></a>
             <a class="button" href="https://www.linkedin.com/in/shahrukhkhan177" target="_blank" rel="noreferrer">LinkedIn ansehen <span class="arrow">↗</span></a>
           </div>
           <div class="hero-stats" aria-label="Profilübersicht">
-            <div class="stat"><strong>Data & AI</strong><span>Engineering-Fokus</span></div>
-            <div class="stat"><strong>Secure by design</strong><span>Sicherheit als Prinzip</span></div>
+            <div class="stat"><strong>Data & Processes</strong><span>Analytischer Schwerpunkt</span></div>
+            <div class="stat"><strong>Software & AI</strong><span>Praktisches Engineering</span></div>
             <div class="stat"><strong>Hands-on</strong><span>Von Idee bis Deployment</span></div>
           </div>
         </div>
@@ -224,32 +228,50 @@
       <section id="work" class="wrap reveal">
         <div class="section-heading">
           <div><div class="section-kicker">01 / Projektarbeit</div><h2>Belege statt Buzzwords.</h2></div>
-          <p class="section-intro">Ich zeige bewusst konkrete Systeme und nachvollziehbare Ergebnisse. Jedes Projekt verbindet Daten, Automatisierung und einen klaren Anwendungsfall.</p>
+          <p class="section-intro">Eigenständig entwickelte Projekte mit nachvollziehbarer Dokumentation, offenen Repositories und praktischen Anwendungsfällen.</p>
         </div>
         <div class="projects">
           <article class="project featured">
-            <div class="project-top"><span class="project-num">01</span><span>Data Engineering · in progress</span></div>
-            <h3>Secure Lakehouse Portfolio</h3>
-            <p>Eine End-to-End-Datenpipeline nach dem Bronze/Silver/Gold-Prinzip: Rohdaten einlesen, bereinigen, modellieren und als analytisches Sternschema für Reporting bereitstellen.</p>
-            <div class="chips"><span class="chip">Microsoft Fabric</span><span class="chip">Dataflow Gen2</span><span class="chip">PySpark</span><span class="chip">Delta</span><span class="chip">SQL</span></div>
+            <div class="project-top"><span class="project-num">01</span><span>Process Mining · Open Source</span></div>
+            <h3>Open Process Intelligence</h3>
+            <p>Eine offene Process-Mining-Anwendung zur Analyse von Geschäfts- und IT-Service-Prozessen. Event-Logs, Prozessgraphen und erste ITSM-Kennzahlen bilden die Grundlage.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">PM4Py</span><span class="chip">DuckDB</span><span class="chip">ITSM</span></div>
+            <a class="project-link" href="https://github.com/S4Good/open-process-intelligence" target="_blank" rel="noopener noreferrer" aria-label="Open Process Intelligence öffnen">Projekt ansehen ↗</a>
           </article>
           <article class="project small">
-            <div class="project-top"><span class="project-num">02</span><span>Security Research</span></div>
-            <h3>Control Mapping Module</h3>
-            <p>Deterministisches Mapping von Security-Findings auf ISO/IEC 27002 Controls – mit Review-Gate, Evidenzschicht und auditierbarer Ergebnislogik.</p>
-            <div class="chips"><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">ISO 27002</span><span class="chip">RAG</span></div>
+            <div class="project-top"><span class="project-num">02</span><span>Knowledge Graph · Go</span></div>
+            <h3>Mangle Knowledge Graph</h3>
+            <p>Ein regelbasierter Abhängigkeitsanalysator für IT-Infrastruktur: Docker-Inventar erfassen, Beziehungen auswerten und die Wirkung von Ausfällen nachvollziehbar erklären.</p>
+            <div class="chips"><span class="chip">Go</span><span class="chip">Google Mangle</span><span class="chip">Datalog</span><span class="chip">Docker</span></div>
+            <a class="project-link" href="https://github.com/S4Good/mangle-knowledge-graph" target="_blank" rel="noopener noreferrer" aria-label="Mangle Knowledge Graph öffnen">Projekt ansehen ↗</a>
           </article>
           <article class="project small">
-            <div class="project-top"><span class="project-num">03</span><span>Private Platform Lab</span></div>
-            <h3>AI-powered HomeLab Intelligence</h3>
-            <p>Ein privates, 24/7 betriebenes Lab für Monitoring, lokale AI und sichere Services. Infrastruktur bleibt bewusst nicht öffentlich exponiert.</p>
-            <div class="chips"><span class="chip">Docker</span><span class="chip">FastAPI</span><span class="chip">Qdrant</span><span class="chip">Ollama</span><span class="chip">Tailscale</span></div>
+            <div class="project-top"><span class="project-num">03</span><span>Applied AI · Document Processing</span></div>
+            <h3>EU Document Intelligence Navigator</h3>
+            <p>Ein Portfolio-Projekt zur strukturierten Verarbeitung und Suche in europäischen Security- und Datenschutzdokumenten.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Document Intelligence</span><span class="chip">Tests</span></div>
+            <a class="project-link" href="https://github.com/S4Good/eu-security-document-intelligence-navigator" target="_blank" rel="noopener noreferrer" aria-label="EU Document Intelligence Navigator öffnen">Projekt ansehen ↗</a>
           </article>
           <article class="project featured">
-            <div class="project-top"><span class="project-num">04</span><span>Civic Data · live project</span></div>
+            <div class="project-top"><span class="project-num">04</span><span>Civic Data · Live</span></div>
             <h3>Lume Dresden</h3>
-            <p>Ein lokales Civic-Data-Projekt für Dresden: Telemetriedaten werden per API eingesammelt, räumlich gespeichert und als verständliche Lageansicht aufbereitet.</p>
-            <div class="chips"><span class="chip">FastAPI</span><span class="chip">PostGIS</span><span class="chip">Python</span><span class="chip">MapLibre</span><span class="chip">Systemd</span></div>
+            <p>Eine hyperlokale Datenanwendung für Dresden: öffentliche Mess- und Störungsdaten sammeln, räumlich speichern und über eine Karte zugänglich machen.</p>
+            <div class="chips"><span class="chip">FastAPI</span><span class="chip">PostGIS</span><span class="chip">MapLibre</span><span class="chip">Python</span></div>
+            <a class="project-link" href="https://lumeapp.space/" target="_blank" rel="noopener noreferrer" aria-label="Lume Dresden öffnen">Projekt ansehen ↗</a>
+          </article>
+          <article class="project featured">
+            <div class="project-top"><span class="project-num">05</span><span>Data Engineering · Portfolio</span></div>
+            <h3>Retail Data Engineering with Microsoft Fabric</h3>
+            <p>Retail-Datenpipeline mit Bronze/Silver/Gold-Architektur, Transformationen und analytischer Modellierung.</p>
+            <div class="chips"><span class="chip">Microsoft Fabric</span><span class="chip">PySpark</span><span class="chip">SQL</span><span class="chip">Power BI</span></div>
+            <a class="project-link" href="https://github.com/S4Good/retail-data-engineering-fabric" target="_blank" rel="noopener noreferrer" aria-label="Retail Data Engineering with Microsoft Fabric öffnen">Projekt ansehen ↗</a>
+          </article>
+          <article class="project small">
+            <div class="project-top"><span class="project-num">06</span><span>HomeLab · Infrastructure</span></div>
+            <h3>Private HomeLab &amp; Local AI</h3>
+            <p>Selbst betriebene Linux- und Docker-Umgebung für Webdienste, Monitoring, Datenbanken, lokale Sprachmodelle und RAG-Experimente.</p>
+            <div class="chips"><span class="chip">Linux</span><span class="chip">Docker</span><span class="chip">Ollama</span><span class="chip">Qdrant</span></div>
+            <a class="project-link" href="https://github.com/S4Good" target="_blank" rel="noopener noreferrer" aria-label="Private HomeLab &amp; Local AI öffnen">Projekt ansehen ↗</a>
           </article>
         </div>
       </section>
@@ -270,14 +292,14 @@
 
       <section id="profile" class="wrap reveal">
         <div class="section-heading">
-          <div><div class="section-kicker">03 / Profil</div><h2>Data Engineering mit Sicherheitsbewusstsein.</h2></div>
-          <p class="section-intro">Ich entwickle mich gezielt in Richtung Junior Data Engineer und Data & AI Platform Engineer – mit einem Fundament aus Prozessverständnis, Datenanalyse und Betriebspraxis.</p>
+          <div><div class="section-kicker">03 / Profil</div><h2>Daten, Prozesse und Technologie.</h2></div>
+          <p class="section-intro">Mein Profil verbindet Data & Process Analysis, Project Management, Software Engineering und Applied AI – mit praktischer Erfahrung aus eigenen Projekten und IT-Infrastruktur.</p>
         </div>
         <div class="skills-layout">
           <article class="profile-card">
             <div class="role">Aktuell</div>
             <h3>Fachinformatiker für Daten- und Prozessanalyse</h3>
-            <p>IHK-Umschulung in Dresden. Praktische Vertiefung in Data Engineering, Automatisierung und Cybersecurity.</p>
+            <p>IHK-Umschulung in Dresden. Praktische Vertiefung in Daten- und Prozessanalyse, Softwareentwicklung, Automatisierung und Applied AI.</p>
             <ul class="micro-list">
               <li>Frühere Verantwortung im datengetriebenen Operations-Umfeld</li>
               <li>Praxisprojekte statt reiner Tutorial-Sammlungen</li>
@@ -288,7 +310,7 @@
             <div class="skill-row"><div class="skill-title">Data Foundation</div><div class="skill-items"><span class="skill-item">Python</span><span class="skill-item">SQL</span><span class="skill-item">PostgreSQL</span><span class="skill-item">Pandas</span><span class="skill-item">Power BI</span><span class="skill-item">Datenmodellierung</span></div></div>
             <div class="skill-row"><div class="skill-title">Platform & Automation</div><div class="skill-items"><span class="skill-item">Docker</span><span class="skill-item">Linux</span><span class="skill-item">Git / GitHub</span><span class="skill-item">FastAPI</span><span class="skill-item">REST APIs</span><span class="skill-item">Systemd</span></div></div>
             <div class="skill-row"><div class="skill-title">Lakehouse & AI</div><div class="skill-items"><span class="skill-item">Microsoft Fabric</span><span class="skill-item">OneLake</span><span class="skill-item">PySpark</span><span class="skill-item">Delta</span><span class="skill-item">RAG</span><span class="skill-item">Qdrant</span></div></div>
-            <div class="skill-row"><div class="skill-title">Security Mindset</div><div class="skill-items"><span class="skill-item">ISO 27002</span><span class="skill-item">CIA-Prinzip</span><span class="skill-item">Nmap</span><span class="skill-item">SSH</span><span class="skill-item">Netzwerksegmentierung</span></div></div>
+            <div class="skill-row"><div class="skill-title">Process & Projects</div><div class="skill-items"><span class="skill-item">Process Mining</span><span class="skill-item">Business Process Analysis</span><span class="skill-item">KPI Analysis</span><span class="skill-item">Project Planning</span><span class="skill-item">Documentation</span></div></div>
           </article>
         </div>
         <div class="facts" aria-label="Ausbildung und Praktikum: Eckdaten">
@@ -308,16 +330,16 @@
           <p class="section-intro">Die Kombination aus Operations-Erfahrung, Ausbildung und selbst aufgebauten Systemen prägt meinen Blick: Technik soll reale Prozesse besser machen.</p>
         </div>
         <div class="timeline">
-          <article class="timeline-item"><div class="timeline-date">2025 – 2027</div><div class="timeline-marker"></div><div class="timeline-content"><h3>IHK-Umschulung & Praxis in Dresden</h3><p>Fachinformatiker für Daten- und Prozessanalyse mit Fokus auf sichere Datenflüsse, Automatisierung und praktische Engineering-Projekte.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">2026 →</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Data & AI Platform Engineering</h3><p>Vertiefung von Lakehouse-Architekturen, Datenqualität, Orchestrierung, Governance und lokaler AI/RAG-Integration.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">Fundament</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Operations & Datenanalyse</h3><p>Erfahrung mit Kennzahlen, Prozessen und operativer Verantwortung – heute die Brücke zwischen Business-Fragen und technischen Lösungen.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">2025 – 2027</div><div class="timeline-marker"></div><div class="timeline-content"><h3>IHK-Umschulung & Praktikum bei Exxeta</h3><p>Fachinformatiker für Daten- und Prozessanalyse in Dresden (2025–2027) mit projektbezogener Praxiserfahrung und eigenständiger Softwareentwicklung.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">2026 →</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Open Source, Software & Applied AI</h3><p>Eigenständige Entwicklung von Process-Mining-Software, Infrastruktur-Knowledge-Graphs und Anwendungen zur Dokumentenanalyse.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">Fundament</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Amazon · Operations & Datenanalyse</h3><p>Berufserfahrung mit operativen Geschäftsprozessen, Kennzahlen und datenbasierten Entscheidungen – die Grundlage für meine heutigen IT-Projekte.</p></div></article>
         </div>
       </section>
 
       <aside class="availability reveal">
         <div class="section-kicker">Let’s build something useful</div>
         <h2>Neugierig auf Daten, Systeme und echte Wirkung.</h2>
-        <p>Für Austausch, Praxisprojekte und passende Einstiegsrollen im Umfeld Data Engineering, Data Platforms oder Security-Automation bin ich über GitHub erreichbar.</p>
+        <p>Für Austausch, Open-Source-Zusammenarbeit und zukünftige Rollen in Data & Process Analysis, IT Consulting, Software Engineering oder Applied AI bin ich über GitHub und LinkedIn erreichbar.</p>
         <a class="button primary" href="https://github.com/S4Good" target="_blank" rel="noreferrer">Mit mir auf GitHub verbinden <span class="arrow">↗</span></a>
         <a class="button" href="https://www.linkedin.com/in/shahrukhkhan177" target="_blank" rel="noreferrer">Auf LinkedIn verbinden <span class="arrow">↗</span></a>
       </aside>
